@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ProductEdit AI Studio",
+  "description": "A high-end product photo editor that uses natural language instructions to remove backgrounds, clean up imperfections, and enhance lighting using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
